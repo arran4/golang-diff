@@ -1,0 +1,17 @@
+-- config.json --
+{
+  "license": "BSD-3-Clause",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "scoop": {},
+    "winget": {},
+    "chocolatey": {},
+    "ebuild-binary": {
+      "category": "dev-util"
+    }
+  }
+}
+-- adoption-blockers.txt --
+Discover the binary from GoReleaser; preserve the golang-diff installed name rather than overwriting GNU diff. Shared binary alias mapping across native formats, validate versionless asset filenames and Windows archive format; wire draft upload and retire direct tap writer.
