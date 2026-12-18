@@ -30,6 +30,8 @@ Hello world    ==  Hello world
 This is a test 1d  This is a test case
 ```
 
+![Terminal comparison of two Go snippets with side-by-side character-level highlighting](docs/screenshots/code-character-diff.png)
+
 **Why it's better:**
 - **Side-by-Side View**: Compare changes in context without mental context switching.
 - **Character-Level Precision**: Highlights exactly what changed within the line (e.g., " case" added).
